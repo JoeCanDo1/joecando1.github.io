@@ -255,6 +255,8 @@ footer .credit{
   font-size:11.5px;color:var(--muted);letter-spacing:.2px;
 }
 footer .credit b{font-weight:800;color:#4E6A65;letter-spacing:.4px}
+footer .credit-link{color:inherit;text-decoration:none;border-bottom:0}
+footer .credit-link:hover,footer .credit-link:focus-visible{text-decoration:underline}
 footer .credit .dot{width:5px;height:5px;border-radius:50%;background:var(--mint-2)}
 
 /* ---------- bottom bar ---------- */
@@ -517,7 +519,7 @@ footer .credit .dot{width:5px;height:5px;border-radius:50%;background:var(--mint
     </section>
 
     <footer>
-      <span class="credit"><span class="dot"></span> صفحة من <b>JoeCanDo</b></span>
+      <span class="credit"><span class="dot"></span> صفحة من <b><a class="credit-link" href="https://joecando.vercel.app/" target="_blank" rel="noopener">JoeCanDo</a></b></span>
       <span class="credit-sep">·</span>
       <span class="draft">نموذج مقترح</span>
     </footer>
